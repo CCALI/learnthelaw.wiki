@@ -20,10 +20,10 @@ Please don't share the address of the development site with anyone who is not te
 * Log in to [http://dev.learnthelaw.org/](http://dev.learnthelaw.org/).
 * In the `Navigation` menu on the left select `Add content` and then `Organization`.
 * Fill out the form to create your organization, be sure to include a logo.
-* The logo image is subject to the following: 
-> Files must be less than **2 MB**.
-> Allowed file types: **png gif jpg jpeg**.
-> Images must be between **110x42** and **330x125** pixels.```
+* The logo image is subject to the following:
+>Files must be less than **2 MB**.
+>Allowed file types: **png gif jpg jpeg**.
+>Images must be between **110x42** and **330x125** pixels.
 * Be sure to click `Save` at the bottom.
 
 ## Adding a classroom to the site.
